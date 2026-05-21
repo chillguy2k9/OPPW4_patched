@@ -14,7 +14,7 @@ This patch overwrites the NVIDIA check instruction with `xor eax, eax` (and NOPs
 ---
 
 ## 🚀 How to Install
-1. Go to the latest release or download the `.rar` file from this repository.
+1. Download the `.rar` file from this repository.
 2. Navigate to your game installation folder (where `OPPW4.exe` is located).
 3. **Backup** your original `OPPW4.exe` (e.g., rename it to `OPPW4.exe.bak`).
 4. Extract the patched `OPPW4.exe` from the downloaded archive and place it in the game folder.
