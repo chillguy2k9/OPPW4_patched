@@ -7,7 +7,7 @@ Unlike DXVK (which translates DirectX to Vulkan and often causes terrible shader
 ---
 
 ## 🌟 Why This Exists
-The Koei Tecmo game engine uses an aggressive hardware whitelist that only accepts **NVIDIA (0x10DE)** or **AMD (0x1002)** graphics cards [1.3.7]. If you are running an Intel iGPU (or even a powerful Intel Arc dGPU) with Vendor ID **0x8086**, the game immediately throws the **`8001-0013`** error and crashes [1.2.6, 1.3.7].
+The Koei Tecmo game engine uses an aggressive hardware whitelist that only accepts **NVIDIA (0x10DE)** or **AMD (0x1002)** graphics cards. If you are running an Intel iGPU (or even a powerful Intel Arc dGPU) with Vendor ID **0x8086**, the game immediately throws the **`8001-0013`** error and crashes.
 
 This patch overwrites the NVIDIA check instruction with `xor eax, eax` (and NOPs) during the first adapter enumeration loop, tricking the game into accepting your Intel GPU as a valid adapter.
 
